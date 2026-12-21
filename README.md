@@ -32,6 +32,12 @@ Open Huveaune_Analysis.ipynb in VS Code, choose the .venv Python kernel, restart
   (44.4%).
 - No clear sustained increase in low-flow
   frequency was established.
+  - Sensitivity analysis confirms that the main
+  rainfall and temperature associations remain
+  consistent after excluding doubtful measurements.
+- All 162 reported low-flow days in 2022 were
+  classified as doubtful, highlighting uncertainty
+  in the annual low-flow assessment.
 
 ## Repository
 https://github.com/roy7D/Huveaune-Water-Analysis

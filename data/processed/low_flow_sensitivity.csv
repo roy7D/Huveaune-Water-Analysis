@@ -1,0 +1,4 @@
+Scenario,Eligible years,Trend (percentage points/year),2022 coverage (%)
+All observations,18,0.030358227079538558,100.0
+Exclude doubtful,14,-0.0,30.410958904109588
+Good quality only,12,-0.0,30.410958904109588
